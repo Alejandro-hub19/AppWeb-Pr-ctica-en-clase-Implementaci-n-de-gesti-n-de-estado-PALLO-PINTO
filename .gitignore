@@ -1,0 +1,13 @@
+# ASP.NET Core
+2-CarritoASP/bin/
+2-CarritoASP/obj/
+
+# Java / Maven
+3-carrito-spring/target/
+*.class
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+*.iml
